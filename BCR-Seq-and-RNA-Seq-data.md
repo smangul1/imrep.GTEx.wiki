@@ -11,10 +11,12 @@ here
 /u/home/s/serghei/scratch/mixcr_bcrseq
 
 # Imrep
-```
-/u/scratch2/k/kwesel/new_fastq_PE/tophat/SRR5248346/mapped
-qsub -m bse -cwd -V -N imrep_SRR5248346 -l h_data=16G,time=10:00:00 run.sh 
-qsub -m bse -cwd -V -N imrep_SRR5248347 -l h_data=16G,time=10:00:00 run.sh
 
+- running
+
+```
+/u/home/k/kwesel/scratch/new_fastq_PE/tophat/SRR5248347/mapped
+qsub -m bse -cwd -V -N imrep_SRR5248349 -l h_data=16G,time=10:00:00 run.sh
+qsub -m bse -cwd -V -N imrep_SRR5248348 -l h_data=16G,time=10:00:00 run.sh
 ```
 
