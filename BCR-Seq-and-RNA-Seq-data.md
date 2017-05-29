@@ -46,4 +46,5 @@ cat * | sort | uniq >mixcr_IGH_allSamples.cdr3
 
 ```
 qsub -cwd -V -N SRR5248346_o7 -l h_data=16G,time=10:00:00 run_SRR5248346_o7.sh 
+/u/home/k/kwesel/scratch/new_fastq_PE/mergeBams
 ```
