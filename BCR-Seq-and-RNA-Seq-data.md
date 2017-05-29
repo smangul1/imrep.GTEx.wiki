@@ -15,17 +15,9 @@ here
 - running
 
 ```
-/u/home/k/kwesel/scratch/new_fastq_PE/tophat/SRR5248347/mapped
-qsub -m bse -cwd -V -N imrep_SRR5248349 -l h_data=16G,time=10:00:00 run.sh
-qsub -m bse -cwd -V -N imrep_SRR5248348 -l h_data=16G,time=10:00:00 run.sh
+qsub -cwd -V -N SRR5248346 -l h_data=16G,time=10:00:00 run.sh
+/u/home/k/kwesel/scratch/new_fastq_PE/mergeBams
 ```
+merge the rest of bams into simgle bam . After it is done run imrep
 
-# ImReP vs mixcr vs BCR-Seq
 
-```
-comm -12 /u/home/s/serghei/scratch/mixcr_bcrseq/SRR5248347/mixcr_IGK.txt SRR5248347_IGK.cdr3 
-CLQHNSYPQTF
-CQQFDNLPLTF
-CQQSYSSPPITF
-
-```
