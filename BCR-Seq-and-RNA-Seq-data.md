@@ -40,4 +40,6 @@ cat * | sort | uniq >mixcr_IGH_allSamples.cdr3
 /u/home/s/serghei/project/ProfilingAdaptiveImmuneRepertoires_GTEx/validation/BCR-Seq/mixcr/IGH
 ```
 
+- IGH : mixcr and bcr-seq = 47 in common
+
 
