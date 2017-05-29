@@ -28,6 +28,11 @@ cat *txt | sort | uniq | wc -l
 /u/home/s/serghei/project/ProfilingAdaptiveImmuneRepertoires_GTEx/validation/BCR-Seq/IGH
 ```
 
+merge into 1 file
+```
+cat *txt | grep -v "*" | sort | uniq >IGH_allSamples_BCR-SEQ.txt
+```
+
 # mixcr
 get all IGH
 ```
