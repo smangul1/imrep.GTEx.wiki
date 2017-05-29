@@ -32,6 +32,7 @@ cat *txt | sort | uniq | wc -l
 get all IGH
 ```
 cat * | sort | uniq >mixcr_IGH_allSamples.cdr3
+/u/home/s/serghei/project/ProfilingAdaptiveImmuneRepertoires_GTEx/validation/BCR-Seq/mixcr/IGH
 ```
 
 
