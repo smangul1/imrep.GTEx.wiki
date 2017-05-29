@@ -42,4 +42,8 @@ cat * | sort | uniq >mixcr_IGH_allSamples.cdr3
 
 - IGH : mixcr and bcr-seq = 47 in common
 
+# options for imrep to reduce number of IGH
 
+```
+qsub -cwd -V -N SRR5248346_o7 -l h_data=16G,time=10:00:00 run_SRR5248346_o7.sh 
+```
