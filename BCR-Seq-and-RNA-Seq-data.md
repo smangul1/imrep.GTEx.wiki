@@ -20,4 +20,18 @@ qsub -cwd -V -N SRR5248346 -l h_data=16G,time=10:00:00 run.sh
 ```
 merge the rest of bams into simgle bam . After it is done run imrep
 
+# BCR-Seq
+
+```
+cat *txt | sort | uniq | wc -l 
+3669
+/u/home/s/serghei/project/ProfilingAdaptiveImmuneRepertoires_GTEx/validation/BCR-Seq/IGH
+```
+
+# mixcr
+get all IGH
+```
+cat * | sort | uniq >mixcr_IGH_allSamples.cdr3
+```
+
 
