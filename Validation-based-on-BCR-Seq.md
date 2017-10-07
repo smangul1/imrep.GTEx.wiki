@@ -1,10 +1,16 @@
-/u/home/t/taylorsh/scratch/imrep_SRA_validation_new
+
+
+
+# Map reads 
+
+/u/home/t/taylorsh/scratch
+
 
 # Download RNA-Seq data
 
 
 ```
-/u/home/h/harryyan//sratoolkit/bin/fastq-dump SRR5248348.sra.1
+while read line; do echo "/u/home/h/harryyan//sratoolkit/bin/fastq-dump ${line} --split-3" >run_${line}.sh;done<samples_sra.txt
 
 while read line; do sample1=$(echo $line | awk '{print $2}'); sample2=$(echo $line | awk '{print $1}'); echo "wget ftp://ftp-trace.ncbi.nih.gov/sra/sra-instant/reads/ByRun/sra/SRR/${sample1}/${sample2}/${sample2}.sra">run_${sample2}.sh;done<samples2.txt
 
