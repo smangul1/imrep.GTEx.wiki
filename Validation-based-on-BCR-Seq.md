@@ -6,6 +6,7 @@
 ```
 while read line; do echo "python /u/home/s/serghei/collab/code/rop-project/benchmark_RNASeq_aligners/code/run.GSNAP.sh ${line}_1.fastq.gz ${line}_2.fastq.gz ${line}_GSNAP">run_${line}.sh;done<samples.txt
 /u/home/t/taylorsh/scratch/data
+ls run*sh | awk '{i+=1;print "qsub -cwd -V -N hisat"i" -l h_data=12G,highp,time=24:00:00 "$1}' >all.sh
 ```
 
 
