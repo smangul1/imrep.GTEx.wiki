@@ -1,5 +1,9 @@
 
+# Data
 
+```
+/u/home/s/serghei/scratch/imrep_review/validation
+```
 
 # Map reads 
 
